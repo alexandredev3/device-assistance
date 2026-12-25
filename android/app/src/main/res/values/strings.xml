@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ajuda</string>
+    <string name="service_description">Você fala o que precisa, e a Ajuda usa o celular para você. Para isso, ela lê o que está na tela e toca nos botões. Ela só faz isso depois que você aperta o botão azul do microfone, e para quando você aperta PARAR.</string>
+</resources>

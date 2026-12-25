@@ -1,0 +1,103 @@
+W 8772 Você
+W 9262 está
+W 9627 na
+W 9792 tela
+P 9797 você
+P 10102 você está
+W 10212 inicial
+P 10388 você está na
+P 10611 você está na tela
+W 10902 do
+W 11032 celular.
+P 11101 você está na tela inicia
+P 11302 você está na tela inicial
+P 11697 você está na tela inicial do
+P 11795 você está na tela inicial do celular
+W 12213 No
+W 12462 alto
+W 12837 aparece
+P 13100 você está na tela inicial do celular a
+P 13118 você está na tela inicial do celular abre
+P 13202 você está na tela inicial do celular abre a
+P 13318 você está na tela inicial do celular abre a câmera
+W 13525 a
+W 13580 data
+W 13951 de
+W 14170 hoje,
+P 14498 você está na tela inicial do celular
+W 14904 sexta-feira,
+E 16000 -
+P 16001 sexta-feira
+W 16201 e
+W 16345 a
+W 16424 previsão
+P 17013 sexta-feira e
+W 17090 do
+P 17121 sexta-feira e a
+W 17221 tempo.
+P 17305 sexta-feira e a previsão
+P 17605 sexta-feira e a previsão do
+P 17731 sexta-feira e a previsão do tempo
+W 18653 No
+W 18850 meio
+P 19130 sexta-feira e a previsão do tempo quanto
+W 19191 ficam
+P 19422 sexta-feira e a previsão do tempo quanto está
+P 19602 sexta-feira e a previsão do tempo quanto está a
+W 19667 os
+P 19712 sexta-feira e a previsão do tempo quanto está a bateria
+W 19831 desenhos
+W 20421 da
+W 20552 Play
+W 20898 Store,
+W 21737 do
+W 21895 Gmail,
+E 22520 -
+P 22521 Tho
+P 22544 Thor
+P 22709 Thor do
+P 22814 Thor do G
+W 22866 do
+P 22904 Thor do Gmail
+W 23036 Fotos
+W 23610 e
+W 23676 do
+P 23705 Thor do Gmail do
+W 23871 YouTube.
+P 24108 Thor do Gmail do fotos
+P 24411 Thor do Gmail do fotos e
+P 24436 Thor do Gmail do fotos e do
+P 24598 Thor do Gmail do fotos e do YouTube
+W 25377 Embaixo
+W 26045 estão
+W 26444 o
+P 26509 Thor do Gmail do fotos e do YouTube embaixo
+W 26512 Telefone,
+P 27001 Thor do Gmail do fotos e do YouTube embaixo estão
+P 27320 Thor do Gmail do fotos e do YouTube embaixo estão o
+P 27417 Thor do Gmail do fotos e do YouTube embaixo estão o telefone
+W 27689 as
+W 27872 Mensagens
+P 28548 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as
+W 28664 e
+W 28781 o
+P 28797 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens
+W 28874 Chrome.
+P 29494 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e
+P 29606 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o
+P 29841 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o chro
+W 29886 Para
+P 29904 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome
+W 30171 abrir
+W 30668 qualquer
+P 30999 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para
+P 31190 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir
+W 31240 um
+W 31362 deles,
+P 31594 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer
+P 32001 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um
+P 32222 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um dele
+W 32249 basta
+P 32307 Thor do Gmail do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles
+W 32679 tocar
+E 32680 -

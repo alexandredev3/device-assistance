@@ -1,0 +1,140 @@
+W 10073 Você
+W 10572 está
+W 10928 na
+W 11094 tela
+P 11242 você
+P 11349 você está
+W 11515 inicial
+P 11753 você está na
+P 11932 você está na tela
+W 12198 do
+W 12333 celular.
+P 12445 você está na tela inicia
+P 12629 você está na tela inicial
+P 12950 você está na tela inicial do
+P 13140 você está na tela inicial do celular
+W 13511 No
+W 13759 alto
+W 14126 aparece
+P 14248 você está na tela inicial do celular a
+P 14267 você está na tela inicial do celular
+P 14342 você está na tela inicial do celular abre
+P 14551 você está na tela inicial do celular abre a
+W 14836 a
+P 14861 você está na tela inicial do celular abre a câmera
+W 14869 data
+P 15243 você está na tela inicial do celular abre a câmera aparece
+W 15252 de
+W 15458 hoje,
+P 15644 você está na tela inicial do celular abre a câmera aparece a
+P 15745 você está na tela inicial do celular abre a câmera aparece a da
+P 15847 você está na tela inicial do celular abre a câmera
+P 15859 você está na tela inicial do celular abre a câmera aparece a data
+P 15937 você está na tela inicial do celular abre a câmera
+P 16041 você está na tela inicial do celular abre a câmera aparece a data de
+P 16077 você está na tela inicial do celular abre a câmera
+P 16149 você está na tela inicial do celular abre a câmera aparece a data de hoje
+W 16221 sexta-feira,
+P 16435 você está na tela inicial do celular abre a câmera
+W 17509 e
+W 17638 a
+W 17727 previsão
+P 18334 você está na tela inicial do celular abre a câmera e
+W 18395 do
+P 18471 você está na tela inicial do celular abre a câmera e a
+W 18525 tempo.
+P 18655 você está na tela inicial do celular abre a câmera e a previsão
+P 18962 você está na tela inicial do celular abre a câmera e a previsão do
+P 19152 você está na tela inicial do celular abre a câmera e a previsão do tempo
+W 19973 No
+W 20154 meio
+W 20511 ficam
+P 20844 você está na tela inicial do celular abre a câmera e a previsão do tempo estava
+W 20991 os
+P 21043 você está na tela inicial do celular abre a câmera e a previsão do tempo
+P 21133 você está na tela inicial do celular abre a câmera e a previsão do tempo estava a bateria
+W 21136 desenhos
+P 21642 você está na tela inicial do celular abre a câmera e a previsão do tempo estava a bateria fica
+W 21746 da
+P 21765 você está na tela inicial do celular abre a câmera e a previsão do tempo estava a bateria ficamos
+P 21866 você está na tela inicial do celular abre a câmera e a previsão do tempo estava a bateria
+W 21871 Play
+W 22200 Store,
+P 22438 você está na tela inicial do celular abre a câmera e a previsão do tempo
+P 22449 você está na tela inicial do celular abre a câmera e a previsão do tempo estava a bateria
+W 23039 do
+W 23199 Gmail,
+W 24163 do
+W 24329 Fotos
+W 24925 e
+W 24988 do
+E 25051 -
+P 25051 e
+P 25155 e o
+W 25167 YouTube.
+P 25268 e o do
+P 25270 do
+P 25554 do fotos
+P 25764 do fotos e
+P 25872 do fotos e do
+P 25958 do fotos e do YouTube
+W 26707 Embaixo
+W 27358 estão
+W 27744 o
+W 27825 Telefone,
+P 27863 do fotos e do YouTube embaixo
+P 28256 do fotos e do YouTube embaixo estão
+P 28553 do fotos e do YouTube embaixo estão o
+P 28750 do fotos e do YouTube embaixo estão o telefone
+W 28993 as
+W 29172 Mensagens
+P 29940 do fotos e do YouTube embaixo estão o telefone as
+W 29977 e
+W 30096 o
+P 30147 do fotos e do YouTube embaixo estão o telefone as mensagens
+W 30169 Chrome.
+P 30843 do fotos e do YouTube embaixo estão o telefone as mensagens e
+P 30953 do fotos e do YouTube embaixo estão o telefone as mensagens e o
+P 31140 do fotos e do YouTube embaixo estão o telefone as mensagens e o chro
+P 31152 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome
+W 31187 Para
+W 31468 abrir
+W 31970 qualquer
+P 32336 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para
+W 32533 um
+P 32543 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir
+W 32673 deles,
+P 32944 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer
+P 33346 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um
+W 33554 basta
+P 33558 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um dele
+P 33747 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles
+W 33991 tocar
+W 34433 no
+W 34575 desenho
+P 34641 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta
+P 34870 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar
+P 35147 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no
+W 35193 ou
+W 35369 me
+W 35528 pedir.
+P 35648 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho
+P 36152 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou
+P 36267 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me
+P 36477 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me pedir
+W 36917 Se
+W 37134 quiser,
+P 37849 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me pedir se
+W 38033 eu
+P 38144 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me pedir se quiser
+W 38172 também
+W 38687 posso
+P 38951 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me pedir se quiser eu
+P 39052 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me pedir se quiser eu também
+W 39057 explicar
+P 39537 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me pedir se quiser eu também posso
+W 39651 para
+W 39920 que
+P 39944 do fotos e do YouTube embaixo estão o telefone as mensagens e o Chrome para abrir qualquer um deles basta tocar no desenho ou me pedir se quiser eu também posso explicar
+W 40078 serve
+E 40079 -
