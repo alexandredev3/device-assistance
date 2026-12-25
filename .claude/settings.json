@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "vibestack": {
+      "source": {
+        "source": "github",
+        "repo": "alexandredev3/vibestack"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "vibestack@vibestack": true
+  }
+}

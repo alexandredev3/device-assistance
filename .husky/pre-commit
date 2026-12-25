@@ -1,0 +1,5 @@
+npm --prefix apps/server run check
+
+if ! git diff --cached --quiet -- apps/android; then
+  (cd apps/android && ./gradlew -w ktlintCheck lintDebug)
+fi
