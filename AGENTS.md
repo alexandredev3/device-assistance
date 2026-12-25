@@ -10,7 +10,9 @@ An Android assistant that uses the phone for its owner, by voice, in Brazilian P
 ## Commands
 
 - `make setup`: install the server's packages, and turn on the commit hook.
-- `make check`: every check and test of both apps. It has to pass before a commit. `make check-server` and `make check-android` run one side.
+- `make check`: `make lint` and `make test`. It has to pass before a commit.
+- `make lint`: the type, style and lint checks of both apps. `make lint-server` and `make lint-android` run one side.
+- `make test`: the tests of both apps. `make test-server` and `make test-android` run one side.
 - `make format`: fix the style of both apps.
 - `make start`: run the server for a connected phone or emulator, with Claude Code as the AI.
 - `make install-app`: build the app and install it on every connected phone or emulator.

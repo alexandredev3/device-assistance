@@ -47,7 +47,7 @@ If both voices are about equally loud and speak at the same moment, the speech s
 
 ## Checks and tests
 
-`make check` runs all the checks and tests of both apps, and `make format` fixes the style of both. These are the parts:
+`make lint` runs the type, style and lint checks of both apps, `make test` runs their tests, and `make check` runs both. Add `-server` or `-android` to `make lint` or `make test` to run one side. `make format` fixes the style of both apps. These are the parts:
 
 In `apps/server/`, after `make setup`:
 
