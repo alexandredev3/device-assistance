@@ -1,5 +1,7 @@
 # Ajuda
 
+## 🚧 Working in progress 🚧
+
 An Android assistant that uses the phone for its owner. The person presses the blue microphone, says what they need in Brazilian Portuguese, and the app opens apps, scrolls, taps and types until it's done. Then it listens again, until the person says "parar".
 
 This version is for testing by the developer. The phone has to stay connected to the computer by USB, because the AI runs through the Claude Code signed in there.
