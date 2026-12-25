@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Plain HTTP is allowed only to this phone itself, where the USB cable forwards to the test server. -->
-<network-security-config>
-    <base-config cleartextTrafficPermitted="false" />
-    <domain-config cleartextTrafficPermitted="true">
-        <domain>127.0.0.1</domain>
-    </domain-config>
-</network-security-config>
